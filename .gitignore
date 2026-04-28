@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+backtests/
+research/
+tools/
+templates/
+Calm Orange Fish/
